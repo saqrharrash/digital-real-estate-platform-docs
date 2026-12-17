@@ -77,4 +77,12 @@
 
 ## screenshots/
 
-لقطات من كل بوابة: السوق، تسجيل الدخول، لوحة المكتب، لوحة الإدارة، الملاك، المستأجر، الفني.
+لقطات من الواجهة:
+
+| السوق العام | لوحة المكتب العقاري | لوحة إدارة المنصة |
+|:-----------:|:-------------------:|:-----------------:|
+| ![market](screenshots/market.png) | ![agency](screenshots/agency-dashboard.png) | ![admin](screenshots/admin-dashboard.png) |
+
+| لوحة الملاك | لوحة المستأجرين |
+|:-----------:|:----------------:|
+| ![owner](screenshots/owner-dashboard.png) | ![tenant](screenshots/tenant-dashboard.png) |
