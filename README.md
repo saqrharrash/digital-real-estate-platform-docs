@@ -86,3 +86,16 @@
 | لوحة الملاك | لوحة المستأجرين |
 |:-----------:|:----------------:|
 | ![owner](screenshots/owner-dashboard.png) | ![tenant](screenshots/tenant-dashboard.png) |
+
+
+---
+
+<div dir="rtl">
+
+## 🔗 المعرض الرقمي الكامل
+
+هذا المشروع جزء من معرض **صقر هراش** للأنظمة الرقمية — استعرض المزيد من الأنظمة والمشاريع مع صور تفصيلية وروابط تجريبية:
+
+**[srhdeveloper.vercel.app — معرض الأنظمة الرقمية](https://srhdeveloper.vercel.app)**
+
+</div>
